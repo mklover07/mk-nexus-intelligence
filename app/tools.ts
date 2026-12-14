@@ -143,8 +143,8 @@ export const tools = [
   {
     name: "UserSearch",
     category: "Social Intelligence",
-    url: "https://usersearch.org",
-    description: "Username and profile search",
+    url: "https://usersearch.com/",
+    description: "Username, email and phone research using public and integrated premium data. Some username searches need no account; full access requires an account and premium data is paid.",
   },
 
   // Domain Intelligence
